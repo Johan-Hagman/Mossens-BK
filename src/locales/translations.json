@@ -1,0 +1,126 @@
+{
+  "en": {
+    "meta": {
+      "title": "Mossens BK · The club",
+      "description": "Meet the teams, follow the fixtures and find your place at Mossens BK."
+    },
+    "brand": {
+      "homeLabel": "Mossens BK home",
+      "subtitle": "Gothenburg · Est. 1932",
+      "footerLabel": "Mossens BK"
+    },
+    "language": {
+      "switchLabel": "Choose language",
+      "english": "English",
+      "swedish": "Swedish"
+    },
+    "navigation": {
+      "label": "Main navigation",
+      "home": "Home"
+    },
+    "home": {
+      "eyebrow": "Mossens Bollklubb · Gothenburg",
+      "titleFirst": "One club.",
+      "titleSecond": "All Mossens.",
+      "description": "A community for everyone who loves the game. Find your team, follow the fixtures, and be part of the club.",
+      "explore": "Explore the club",
+      "hero": {
+        "alt": "Mossens BK players and coaches gathered on the football pitch"
+      },
+      "sections": {
+        "eyebrow": "Find your way",
+        "title": "Everything Mossens.",
+        "description": "The club, the teams and everything happening around the pitch."
+      },
+      "clubNote": "Local roots. Open doors. A place for everyone."
+    },
+    "sections": {
+      "teams": {
+        "label": "Teams",
+        "description": "Meet our teams and the people behind them."
+      },
+      "schedule": {
+        "label": "Schedule",
+        "description": "Fixtures, training times and match days."
+      },
+      "club": {
+        "label": "Our club",
+        "description": "A little club with a lot of heart."
+      },
+      "merch": {
+        "label": "Merch",
+        "description": "Wear the colours. Support the club."
+      }
+    },
+    "comingSoon": {
+      "message": "This part of the club website is coming soon.",
+      "backHome": "Back to home"
+    },
+    "footer": {
+      "motto": "One club. All Mossens.",
+      "location": "Gothenburg, Sweden"
+    }
+  },
+  "sv": {
+    "meta": {
+      "title": "Mossens BK · Föreningen",
+      "description": "Lär känna våra lag, följ matcherna och hitta din plats i Mossens BK."
+    },
+    "brand": {
+      "homeLabel": "Mossens BK startsida",
+      "subtitle": "Göteborg · Grundad 1932",
+      "footerLabel": "Mossens BK"
+    },
+    "language": {
+      "switchLabel": "Välj språk",
+      "english": "Engelska",
+      "swedish": "Svenska"
+    },
+    "navigation": {
+      "label": "Huvudmeny",
+      "home": "Hem"
+    },
+    "home": {
+      "eyebrow": "Mossens Bollklubb · Göteborg",
+      "titleFirst": "En förening.",
+      "titleSecond": "Hela Mossens.",
+      "description": "En gemenskap för alla som älskar fotboll. Hitta ditt lag, följ matcherna och bli en del av föreningen.",
+      "explore": "Upptäck föreningen",
+      "hero": {
+        "alt": "Mossens BK:s spelare och ledare samlade på fotbollsplanen"
+      },
+      "sections": {
+        "eyebrow": "Hitta rätt",
+        "title": "Hela Mossens.",
+        "description": "Föreningen, våra lag och allt som händer runt planen."
+      },
+      "clubNote": "Lokal förankring. Öppna dörrar. En plats för alla."
+    },
+    "sections": {
+      "teams": {
+        "label": "Våra lag",
+        "description": "Lär känna våra lag och människorna bakom dem."
+      },
+      "schedule": {
+        "label": "Matcher",
+        "description": "Matcher, träningstider och matchdagar."
+      },
+      "club": {
+        "label": "Föreningen",
+        "description": "En liten förening med ett stort hjärta."
+      },
+      "merch": {
+        "label": "Supporterprylar",
+        "description": "Bär färgerna. Stötta föreningen."
+      }
+    },
+    "comingSoon": {
+      "message": "Den här delen av föreningens webbplats kommer snart.",
+      "backHome": "Till startsidan"
+    },
+    "footer": {
+      "motto": "En förening. Hela Mossens.",
+      "location": "Göteborg, Sverige"
+    }
+  }
+}
